@@ -1,21 +1,25 @@
 function Contact() {
   return (
-    <section id="contact" className="container text-center contact">
-      <h2>Contáctame</h2>
+    <section className="contact">
+      <div id="contact"></div>
 
-      <p>
-        ¿Tienes un proyecto o quieres trabajar conmigo? Estoy abierto a
-        oportunidades.
-      </p>
+      <div className="container text-center">
+        <h2>Contáctame</h2>
 
-      <a
-        href="https://wa.link/vclvyf"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="btn btn-primary"
-      >
-        Escribirme por WhatsApp
-      </a>
+        <p>
+          ¿Tienes un proyecto o quieres trabajar conmigo? Estoy abierto a
+          oportunidades.
+        </p>
+
+        <a
+          href="https://wa.link/vclvyf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn btn-primary"
+        >
+          Escribirme por WhatsApp
+        </a>
+      </div>
     </section>
   );
 }
