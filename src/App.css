@@ -1,38 +1,131 @@
-.App {
+/* BASE */
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* CONTENEDOR */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+/* NAVBAR */
+nav {
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  padding: 15px 0;
+}
+
+nav h2 {
+  margin: 0;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+/* HERO */
+.hero {
   text-align: center;
+  padding: 100px 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.hero h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #f8fafc;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.hero p {
+  margin-top: 20px;
+  color: #787f89;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+/* BOTONES */
+.btn-custom {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #0ea5e9, #6366f1);
   color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
 }
 
-.App-link {
-  color: #61dafb;
+.btn-custom:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(99,102,241,0.5);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* TITULOS */
+h2 {
+  font-weight: bold;
+  color: #6f7478;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+/* CARDS */
+.card {
+  background: #1e293b;
+  border-radius: 20px;
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* IMAGENES */
+.card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+/* TEXTO */
+.card p {
+  color: #45484c;
+  font-size: 0.95rem;
+}
+
+/* CONTACT */
+section button {
+  border: none;
+  background: linear-gradient(135deg, #22c55e, #4ade80);
+  padding: 12px 25px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+section button:hover {
+  transform: scale(1.05);
+}
+
+section button a {
+  color: #022c22;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* FOOTER */
+footer, section:last-child {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+  border-top: 1px solid rgba(255,255,255,0.05);
 }
