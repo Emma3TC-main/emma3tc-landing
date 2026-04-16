@@ -1,10 +1,12 @@
 function Footer() {
   return (
-    <section className="container">
-      <p>
-        &copy; Creado por Emmanuel Misael con ❤️. Todos los derechos reservados.
-      </p>
-    </section>
+    <footer className="footer text-center">
+      <div className="container">
+        <p>
+          © {new Date().getFullYear()} Emmanuel Misael — Desarrollado con ❤️
+        </p>
+      </div>
+    </footer>
   );
 }
 
